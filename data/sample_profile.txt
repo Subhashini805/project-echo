@@ -1,0 +1,3 @@
+Fictional student profile: Alex Morgan is a III-Year Computer Science and Engineering student.
+Alex Morgan is interested in personal knowledge assistants and web development.
+Career goal: become an applied AI engineer and create accessible educational tools.

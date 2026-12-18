@@ -1,0 +1,5 @@
+Fictional project history:
+Project ECHO is a personal knowledge assistant digital twin for approved personal and academic information.
+It helps users access and present personal knowledge and is intended to solve the problem of fragmented
+profile and document information.
+Campus Event Match is a fictional web application that recommends student events based on interests.

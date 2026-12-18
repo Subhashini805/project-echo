@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+.streamlit/
+.steamlit/
+secrets.toml
+.venv/
+venv/
+__pycache__/
+*.pyc
+uploads/
+echo.db
+*.log

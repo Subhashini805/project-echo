@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PROJECT ECHO — Digital Twin</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-mark">E</div><div><b>PROJECT ECHO</b><small>DIGITAL TWIN</small></div></div>
+    <nav>
+      <button class="nav active" data-page="overview">⌁ <span>Overview</span></button>
+      <button class="nav" data-page="profile">◉ <span>Profile</span></button>
+      <button class="nav" data-page="skills">⌘ <span>My Skills</span></button>
+      <button class="nav" data-page="projects">◇ <span>Projects</span></button>
+      <button class="nav" data-page="documents">▤ <span>Documents</span></button>
+      <button class="nav" data-page="chat">✦ <span>AI Chat</span></button>
+      <button class="nav" data-page="evidence">≋ <span>Evidence Sources</span></button>
+      <button class="nav" data-page="settings">⚙ <span>Settings</span></button>
+    </nav>
+    <div class="demo-card"><span class="pulse"></span><div><b>Demo Twin Online</b><small>Fictional profile active</small></div></div>
+  </aside>
+
+  <main>
+    <header>
+      <div><p class="eyebrow">PERSONAL KNOWLEDGE SYSTEM</p><h1 id="page-title">Digital Twin Overview</h1></div>
+      <div class="header-actions"><span class="status">● APPROVED DATA ONLY</span><button id="demo-btn" class="ghost">Student Interview Demo</button></div>
+    </header>
+
+    <section id="overview" class="page active">
+      <div class="hero">
+        <div><p class="tag">FICTIONAL STUDENT DEMO</p><h2>Meet <span id="hero-name">Alex Morgan</span></h2><p id="hero-headline"></p><button class="primary" data-go="chat">Interview this digital twin →</button></div>
+        <div class="orb"><div>E</div></div>
+      </div>
+      <div class="stat-grid">
+        <article><small>APPROVED SKILLS</small><strong id="skill-count">0</strong><p>Technical capabilities</p></article>
+        <article><small>PROJECTS</small><strong id="project-count">0</strong><p>Portfolio experiences</p></article>
+        <article><small>DOCUMENTS</small><strong id="document-count">0</strong><p>Knowledge sources</p></article>
+      </div>
+      <div class="section-grid">
+        <article class="panel"><div class="panel-title"><h3>Recent Projects</h3><button class="text-btn" data-go="projects">View all</button></div><div id="overview-projects"></div></article>
+        <article class="panel"><div class="panel-title"><h3>Knowledge Health</h3></div><div class="health"><div class="ring">92%</div><div><b>Profile readiness</b><p>Approved, structured sources are ready for interviews.</p></div></div></article>
+      </div>
+    </section>
+
+    <section id="profile" class="page">
+      <div class="page-heading"><div><p class="eyebrow">IDENTITY</p><h2>Profile</h2></div><button id="save-profile" class="primary">Save profile</button></div>
+      <form id="profile-form" class="panel form-panel">
+        <label>Name<input name="name"></label><label>Headline<input name="headline"></label>
+        <label class="wide">Biography<textarea name="bio" rows="3"></textarea></label>
+        <label class="wide">Education<textarea name="education" rows="3"></textarea></label>
+        <label class="wide">Career Goals<textarea name="career_goals" rows="3"></textarea></label>
+      </form>
+    </section>
+
+    <section id="skills" class="page">
+      <div class="page-heading"><div><p class="eyebrow">CAPABILITIES</p><h2>My Skills</h2></div><button class="primary" id="add-skill">+ Add skill</button></div>
+      <div id="skills-grid" class="card-grid"></div>
+    </section>
+
+    <section id="projects" class="page">
+      <div class="page-heading"><div><p class="eyebrow">PORTFOLIO</p><h2>Projects</h2></div><button class="primary" id="add-project">+ Add project</button></div>
+      <div id="projects-grid" class="card-grid"></div>
+    </section>
+
+    <section id="documents" class="page">
+      <div class="page-heading"><div><p class="eyebrow">KNOWLEDGE BASE</p><h2>Documents</h2></div></div>
+      <label class="upload-zone" id="upload-zone"> <input type="file" id="file-input" accept=".pdf,.docx,.txt"><span class="upload-icon">＋</span><b>Upload portfolio evidence</b><small>PDF, DOCX or TXT · maximum 20 MB</small></label>
+      <div id="documents-list" class="document-list"></div>
+    </section>
+
+    <section id="chat" class="page">
+      <div class="chat-layout">
+        <div class="chat-main">
+          <div class="chat-header"><div class="mini-orb">E</div><div><b id="chat-name">Alex Morgan</b><small>Digital Twin · approved sources only</small></div></div>
+          <div id="messages" class="messages"><div class="message assistant">Hello! I'm Alex's fictional digital twin. Ask about projects, skills, strengths, or career goals.</div></div>
+          <div class="suggestions">
+            <button>Tell me about your projects</button><button>What programming languages do you know?</button><button>What are your strengths?</button><button>What are your career goals?</button>
+          </div>
+          <form id="chat-form" class="chat-input"><input id="chat-question" placeholder="Ask this digital twin anything..." autocomplete="off"><button>➤</button></form>
+        </div>
+        <aside class="chat-evidence"><div class="panel-title"><h3>Evidence for answer</h3><span id="evidence-count">0 sources</span></div><div id="chat-evidence">Evidence will appear here after an answer.</div></aside>
+      </div>
+    </section>
+
+    <section id="evidence" class="page">
+      <div class="page-heading"><div><p class="eyebrow">TRACEABILITY</p><h2>Evidence Sources</h2></div></div>
+      <div id="evidence-all" class="evidence-list"></div>
+    </section>
+
+    <section id="settings" class="page">
+      <div class="page-heading"><div><p class="eyebrow">CONTROL CENTER</p><h2>Privacy & Settings</h2></div></div>
+      <div class="settings-grid">
+        <article class="panel"><h3>Data consent</h3><p>Only approved profile and document data may be used in answers.</p><label class="toggle"><input id="consent" type="checkbox"> <span></span> Allow approved knowledge</label></article>
+        <article class="panel"><h3>Demo mode</h3><p>Keep the fictional student account clearly identified.</p><label class="toggle"><input id="demo-mode" type="checkbox"> <span></span> Fictional demo enabled</label></article>
+        <article class="panel danger"><h3>Delete profile data</h3><p>Permanently remove profile, skills, projects, achievements and documents.</p><button id="delete-data" class="danger-btn">Delete my twin data</button></article>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="item-dialog"><form id="item-form" method="dialog"><h3 id="dialog-title"></h3><div id="dialog-fields"></div><div class="dialog-actions"><button value="cancel" class="ghost">Cancel</button><button id="dialog-save" value="default" class="primary">Save</button></div></form></dialog>
+  <div id="toast"></div>
+  <script src="/static/app.js"></script>
+</body>
+</html>

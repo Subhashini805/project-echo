@@ -1,0 +1,3 @@
+Fictional educational equipment manual. This text is optional workshop context, not a safety authority.
+For simulated monitoring examples, temperature, vibration and pressure readings are compared with
+sample thresholds only. Potential faults require qualified human inspection.

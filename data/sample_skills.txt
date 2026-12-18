@@ -1,0 +1,3 @@
+Fictional skills document:
+Programming languages and tools mentioned: Python, Java, SQL, JavaScript and Git.
+Alex Morgan has experience with machine learning fundamentals, SQLite and Flask.
