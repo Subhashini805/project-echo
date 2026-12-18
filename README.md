@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Project ECHO
 
 Project ECHO is a Streamlit personal digital-twin knowledge assistant backed by SQLite, keyword RAG,
@@ -55,6 +54,3 @@ Gemini receives approved context and can process it according to the provider's 
 
 - `POST /ask` with `{"question":"What programming skills are in my profile?"}`
 - `GET /profile`
-=======
-# project-echo
->>>>>>> origin/main
